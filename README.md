@@ -92,13 +92,13 @@ WiSense supports Windows, Linux, and macOS, but the available measurements depen
 internet-monitor capabilities
 ```
 
-to see which measurements are available on your machine. See the [platform capabilities guide](docs/CAPABILITIES.md) for details.
+to see which measurements are available on your machine.
 
 ## Privacy
 
 Monitoring data is processed locally. The `serve` command binds to `127.0.0.1` by default; history is held in the running process's memory. AI explanations, multi-machine features, and MQTT integrations are optional and off by default.
 
-Some features make network requests: diagnostics contact public connectivity test endpoints, speed tests transfer data through Cloudflare, and the dashboard loads chart and font assets from public CDNs. Review the [privacy guide](docs/PRIVACY.md) before enabling optional integrations.
+Some features make network requests: diagnostics contact public connectivity test endpoints, speed tests transfer data through Cloudflare, and the dashboard loads chart and font assets from public CDNs. AI explanations and multi-machine integrations should only be enabled when you have reviewed their configuration and data flows.
 
 ## Development
 
@@ -119,17 +119,10 @@ The dashboard is plain HTML, CSS, and JavaScript; there is no frontend build ste
 internet_monitor/  Python monitoring, providers, CLI, and local API
 src/               WiSense dashboard
 tests/             JavaScript and Python tests
-docs/              Installation, usage, architecture, and platform guides
 ```
 
-More information:
-
-- [Usage guide](docs/USAGE.md)
-- [Installation options](docs/INSTALLATION.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Configuration](docs/CONFIG.md)
-- [Troubleshooting](docs/TROUBLESHOOTING.md)
+For available commands and platform capabilities, run `internet-monitor --help` and `internet-monitor capabilities`.
 
 ## License
 
-WiSense is released under the [MIT License](LICENSE).
+The project metadata declares the MIT license in [`pyproject.toml`](pyproject.toml).

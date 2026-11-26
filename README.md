@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="src/assets/logo.svg" alt="Internet Monitor Logo" width="80" />
+  <img src="src/assets/logo.svg" alt="WiSense Logo" width="80" />
 </p>
 
-<h1 align="center">📡 Internet Monitor</h1>
+<h1 align="center">📡 WiSense</h1>
 
 <p align="center">
   <strong>Local-first internet monitoring — any connection, every app, Wi-Fi included — with honest data.</strong>
@@ -16,7 +16,7 @@
 
 ---
 
-Internet Monitor watches your internet connection of any kind — Wi-Fi, Ethernet, VPN or mobile data —
+WiSense watches your internet connection of any kind — Wi-Fi, Ethernet, VPN or mobile data —
 shows which apps are downloading and uploading, reads your Wi-Fi link from the operating system, runs a step-by-step
 connectivity check (link → router → DNS → HTTPS → latency), and explains what it finds
 with the evidence behind each conclusion. It runs on your machine; nothing is uploaded.
